@@ -64,9 +64,9 @@ Direct developer email support can be purchased through a [Support Plan][4] or b
 © LightningChart Ltd 2009-2026. All rights reserved.
 
 
-[SunBurst Chart]: https://lightningchart.com/js-charts/api-documentation/v8.3.0/classes/SunBurstChart.html
-[Chart XY]: https://lightningchart.com/js-charts/api-documentation/v8.3.0/classes/ChartXY.html
-[Axis XY]: https://lightningchart.com/js-charts/api-documentation/v8.3.0/classes/Axis.html
-[Bar chart]: https://lightningchart.com/js-charts/api-documentation/v8.3.0/classes/BarChart.html
-[Cursor Formatter]: https://lightningchart.com/js-charts/api-documentation/v8.3.0/types/CursorFormatter.html
+[SunBurst Chart]: https://lightningchart.com/js-charts/api-documentation/v9.0.0/classes/SunBurstChart.html
+[Chart XY]: https://lightningchart.com/js-charts/api-documentation/v9.0.0/classes/ChartXY.html
+[Axis XY]: https://lightningchart.com/js-charts/api-documentation/v9.0.0/classes/Axis.html
+[Bar chart]: https://lightningchart.com/js-charts/api-documentation/v9.0.0/classes/BarChart.html
+[Cursor Formatter]: https://lightningchart.com/js-charts/api-documentation/v9.0.0/types/CursorFormatter.html
 
